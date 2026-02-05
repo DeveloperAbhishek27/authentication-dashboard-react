@@ -1,0 +1,93 @@
+/* =========================
+   REACT CALENDAR – PREMIUM 3D STYLE
+   ========================= */
+
+.react-calendar {
+  background: rgba(255, 255, 255, 0.95);
+  border: none !important;
+  border-radius: 20px;
+  padding: 14px;
+  backdrop-filter: blur(2px);
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(73, 61, 233, 0.6);
+  font-family: inherit;
+}
+
+/* =========================
+   NAVIGATION (MONTH/YEAR)
+   ========================= */
+
+.react-calendar__navigation {
+  margin-bottom: 18px;
+}
+
+.react-calendar__navigation button {
+  min-width: 38px;
+  background: transparent;
+  border-radius: 10px;
+  color: #0168fa;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.react-calendar__navigation button:disabled {
+  background: transparent;
+  color: #ccc;
+}
+
+/* =========================
+   WEEK DAYS (Sun – Sat)
+   ========================= */
+
+.react-calendar__month-view__weekdays {
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 600;
+  color: #0168fa;
+  margin-bottom: 16px;
+}
+
+.react-calendar__month-view__weekdays abbr {
+  text-decoration: none;
+}
+
+/* =========================
+   DATE TILES (ROWS / CELLS)
+   ========================= */
+
+.react-calendar__tile {
+  padding: 12px 6px;
+  border-radius: 14px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+  position: relative;
+}
+
+.react-calendar__tile--active {
+  background: linear-gradient(135deg, #0168fa, #0168fa) !important;
+  color: #ffffff !important;
+  box-shadow: 0 0px 15px rgba(120, 90, 1, 0.2);
+  transform: scale(1.1);
+}
+
+/* =========================
+   DISABLED DATES
+   ========================= */
+
+.react-calendar__tile:disabled {
+  background: transparent;
+  color: #c7c7c7;
+}
+
+/* =========================
+   REMOVE DEFAULT FOCUS
+   ========================= */
+
+.react-calendar__tile:focus {
+  outline: none;
+}
+
+.perspective {
+  perspective: 1200px;
+}

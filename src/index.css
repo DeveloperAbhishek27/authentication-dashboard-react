@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  body {
+    font-family: "Roboto", sans-serif;
+  }
+  .HeadingH1 {
+    @apply text-4xl sm:text-5xl  lg:text-7xl 
+           font-bold 
+           bg-gradient-to-r from-brand via-brand to-brand/40
+           bg-clip-text text-transparent  pb-3;
+  }
+
+  .headingH2 {
+    @apply text-3xl sm:text-5xl  text-center
+         font-bold
+         bg-gradient-to-l 
+         from-brand  
+         to-brand 
+         bg-clip-text text-transparent
+         pb-3;
+  }
+  .profileH2 {
+    @apply text-2xl  sm:text-4xl 
+         font-bold
+         bg-gradient-to-tl 
+         from-brand/90 
+         via-brand/50 
+         to-brand pb-2
+         bg-clip-text text-transparent;
+  }
+  .profileH1 {
+    @apply text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-tr from-brand to-brand/70;
+  }
+}
